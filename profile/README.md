@@ -1,7 +1,7 @@
 # oqlos
 
 [![Organization](https://img.shields.io/badge/GitHub-oqlos-black.svg)](https://github.com/oqlos)
-[![Projects](https://img.shields.io/badge/projects-24-blue.svg)](https://github.com/oqlos?tab=repositories)
+[![Projects](https://img.shields.io/badge/projects-25-blue.svg)](https://github.com/oqlos?tab=repositories)
 [![License](https://img.shields.io/badge/license-Apache%202.0-blue.svg)](https://opensource.org/licenses/Apache-2.0)
 
 OQL/DOQL quality and compliance automation for web and lab systems.
@@ -20,6 +20,7 @@ OQL/DOQL quality and compliance automation for web and lab systems.
 | [oql-scenario](https://oqlos.github.io/oql-scenario/) | Canonical OQL scenario store + read-mostly HTTP API (single source for c2004 and oqlos) | Python |
 | [oqlos](https://oqlos.github.io/oqlos/) | OqlOS — Operation Query Language runtime for hardware testing | Python |
 | [oqlos-com](https://oqlos.com/) | oqlos.com — official OqlOS & DSLLM website, B2B offer catalog, and admin studio (`admin.oqlos.com`) | PHP |
+| [pay](https://pay.oqlos.com/) | OqlOS Pay (`pay.oqlos.com`) — B2B checkout, multi-PSP gateway, and HMAC-SHA256 webhook outbox | PHP |
 | [piadc](https://oqlos.github.io/piadc/) | ADS1115 ADC Web Panel, REST API, WebSocket API and CLI for Raspberry Pi | Python |
 | [pilcd](https://oqlos.github.io/pilcd/) | Pilcd | — |
 | [pimodbus](https://oqlos.github.io/pimodbus/) | Shared Modbus RTU helpers for Waveshare IO and analog input modules | Python |
@@ -42,7 +43,7 @@ OQL/DOQL quality and compliance automation for web and lab systems.
 
 ## Statystyki
 
-- **Łącznie projektów**: 23
+- **Łącznie projektów**: 24
 - **Strony projektów**: `https://oqlos.github.io/<repo>/`
 
 _Ostatnia aktualizacja: 2026-12-20_
