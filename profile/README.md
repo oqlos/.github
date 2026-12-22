@@ -17,7 +17,7 @@ OQL/DOQL quality and compliance automation for web and lab systems.
 | [backend-shared-py](https://oqlos.github.io/backend-shared-py/) | Reusable shared backend library for C2004 services | Python |
 | [connect-scenario](https://oqlos.github.io/connect-scenario/) | Connect Scenario | HTML |
 | [dsllm](https://oqlos.github.io/dsllm/) | DSLLM — restricted NL->DSL deployment specifications, SVGDoc studio, and PHP/Sorust server runtime | JavaScript |
-| [dsllm-browser](https://oqlos.github.io/dsllm-browser/) | Project in the organization ecosystem. | JavaScript |
+| [dsllm-browser](https://oqlos.github.io/dsllm-browser/) | Dsllm Browser | JavaScript |
 | [oql-scenario](https://oqlos.github.io/oql-scenario/) | Canonical OQL scenario store + read-mostly HTTP API (single source for c2004 and oqlos) | Python |
 | [oqlos](https://oqlos.github.io/oqlos/) | OqlOS — Operation Query Language runtime for hardware testing | Python |
 | [oqlos-com](https://oqlos.github.io/oqlos-com/) | Oqlos Com | PHP |
