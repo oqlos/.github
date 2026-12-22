@@ -17,7 +17,7 @@ OQL/DOQL quality and compliance automation for web and lab systems.
 | [backend-shared-py](https://oqlos.github.io/backend-shared-py/) | Reusable shared backend library for C2004 services | Python |
 | [connect-scenario](https://oqlos.github.io/connect-scenario/) | Connect Scenario | HTML |
 | [dsllm](https://oqlos.github.io/dsllm/) | DSLLM — restricted NL->DSL deployment specifications, SVGDoc studio, and PHP/Sorust server runtime | JavaScript |
-| [oql-scenario](https://oqlos.github.io/oql-scenario/) | Oql Scenario | Python |
+| [oql-scenario](https://oqlos.github.io/oql-scenario/) | Canonical OQL scenario store + read-mostly HTTP API (single source for c2004 and oqlos) | Python |
 | [oqlos](https://oqlos.github.io/oqlos/) | OqlOS — Operation Query Language runtime for hardware testing | Python |
 | [oqlos-com](https://oqlos.github.io/oqlos-com/) | Oqlos Com | PHP |
 | [pay](https://oqlos.github.io/pay/) | Pay | PHP |
@@ -25,7 +25,7 @@ OQL/DOQL quality and compliance automation for web and lab systems.
 | [piadc](https://oqlos.github.io/piadc/) | ADS1115 ADC Web Panel, REST API, WebSocket API and CLI for Raspberry Pi | Python |
 | [pilcd](https://oqlos.github.io/pilcd/) | Pilcd | — |
 | [pimodbus](https://oqlos.github.io/pimodbus/) | Shared Modbus RTU helpers for Waveshare IO and analog input modules | Python |
-| [pirtc](https://oqlos.github.io/pirtc/) | Pirtc | Python |
+| [pirtc](https://oqlos.github.io/pirtc/) | Raspberry Pi RTC & WatchDog Management Package | Python |
 | [rpi-brushless](https://oqlos.github.io/rpi-brushless/) | Rpi Brushless | HTML |
 | [rpi-firmware](https://oqlos.github.io/rpi-firmware/) | Rpi Firmware | — |
 | [rpi-motor-arm69ak](https://oqlos.github.io/rpi-motor-arm69ak/) | Rpi Motor Arm69Ak | — |
