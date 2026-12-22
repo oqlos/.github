@@ -1,7 +1,7 @@
 # oqlos
 
 [![Organization](https://img.shields.io/badge/GitHub-oqlos-black.svg)](https://github.com/oqlos)
-[![Projects](https://img.shields.io/badge/projects-25-blue.svg)](https://github.com/oqlos?tab=repositories)
+[![Projects](https://img.shields.io/badge/projects-26-blue.svg)](https://github.com/oqlos?tab=repositories)
 [![License](https://img.shields.io/badge/license-Apache%202.0-blue.svg)](https://opensource.org/licenses/Apache-2.0)
 
 OQL/DOQL quality and compliance automation for web and lab systems.
@@ -16,15 +16,16 @@ OQL/DOQL quality and compliance automation for web and lab systems.
 |---------|------|-------|
 | [backend-shared-py](https://oqlos.github.io/backend-shared-py/) | Reusable shared backend library for C2004 services | Python |
 | [connect-scenario](https://oqlos.github.io/connect-scenario/) | Connect Scenario | HTML |
-| [dsllm](https://github.com/oqlos/dsllm) | DSLLM — restricted NL->DSL deployment specifications, SVGDoc studio, and PHP/Sorust server runtime | Python / PHP |
-| [oql-scenario](https://oqlos.github.io/oql-scenario/) | Canonical OQL scenario store + read-mostly HTTP API (single source for c2004 and oqlos) | Python |
+| [dsllm](https://oqlos.github.io/dsllm/) | DSLLM — restricted NL->DSL deployment specifications, SVGDoc studio, and PHP/Sorust server runtime | JavaScript |
+| [oql-scenario](https://oqlos.github.io/oql-scenario/) | Oql Scenario | Python |
 | [oqlos](https://oqlos.github.io/oqlos/) | OqlOS — Operation Query Language runtime for hardware testing | Python |
-| [oqlos-com](https://oqlos.com/) | oqlos.com — official OqlOS & DSLLM website, B2B offer catalog, and admin studio (`admin.oqlos.com`) | PHP |
-| [pay](https://pay.oqlos.com/) | OqlOS Pay (`pay.oqlos.com`) — B2B checkout, multi-PSP gateway, and HMAC-SHA256 webhook outbox | PHP |
+| [oqlos-com](https://oqlos.github.io/oqlos-com/) | Oqlos Com | PHP |
+| [pay](https://oqlos.github.io/pay/) | Pay | PHP |
+| [pay-oqlos-com](https://oqlos.github.io/pay-oqlos-com/) | Pay Oqlos Com | PHP |
 | [piadc](https://oqlos.github.io/piadc/) | ADS1115 ADC Web Panel, REST API, WebSocket API and CLI for Raspberry Pi | Python |
 | [pilcd](https://oqlos.github.io/pilcd/) | Pilcd | — |
 | [pimodbus](https://oqlos.github.io/pimodbus/) | Shared Modbus RTU helpers for Waveshare IO and analog input modules | Python |
-| [pirtc](https://oqlos.github.io/pirtc/) | Raspberry Pi RTC & WatchDog Management Package | Python |
+| [pirtc](https://oqlos.github.io/pirtc/) | Pirtc | Python |
 | [rpi-brushless](https://oqlos.github.io/rpi-brushless/) | Rpi Brushless | HTML |
 | [rpi-firmware](https://oqlos.github.io/rpi-firmware/) | Rpi Firmware | — |
 | [rpi-motor-arm69ak](https://oqlos.github.io/rpi-motor-arm69ak/) | Rpi Motor Arm69Ak | — |
@@ -36,14 +37,14 @@ OQL/DOQL quality and compliance automation for web and lab systems.
 | [ts-utils](https://oqlos.github.io/ts-utils/) | Ts Utils | TypeScript |
 | [usb-adc-dfr1184](https://oqlos.github.io/usb-adc-dfr1184/) | DFRobot DFR1184 0-10 V UART ADC adapter for Raspberry Pi 3 and OqlOS | Python |
 | [usb-adc-mcp2221](https://oqlos.github.io/usb-adc-mcp2221/) | Typed MCP2221A USB GPIO/ADC/DAC/I2C adapter for OqlOS | Python |
-| [user](https://user.oqlos.com/) | OqlOS Customer Portal (`user.oqlos.com`) — PersonAuth OIDC+PKCE, B2B VAT, proforma & entitlements | PHP |
-| [www](https://oqlos.github.io/www/) | Www (legacy WebOrg hub; active site at oqlos/oqlos-com) | PHP |
+| [user](https://oqlos.github.io/user/) | User | PHP |
+| [www](https://oqlos.github.io/www/) | Www | PHP |
 
 ---
 
 ## Statystyki
 
-- **Łącznie projektów**: 24
+- **Łącznie projektów**: 25
 - **Strony projektów**: `https://oqlos.github.io/<repo>/`
 
-_Ostatnia aktualizacja: 2026-12-20_
+_Ostatnia aktualizacja: 2026-12-22_
