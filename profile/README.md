@@ -1,7 +1,7 @@
 # oqlos
 
 [![Organization](https://img.shields.io/badge/GitHub-oqlos-black.svg)](https://github.com/oqlos)
-[![Projects](https://img.shields.io/badge/projects-26-blue.svg)](https://github.com/oqlos?tab=repositories)
+[![Projects](https://img.shields.io/badge/projects-27-blue.svg)](https://github.com/oqlos?tab=repositories)
 [![License](https://img.shields.io/badge/license-Apache%202.0-blue.svg)](https://opensource.org/licenses/Apache-2.0)
 
 OQL/DOQL quality and compliance automation for web and lab systems.
@@ -17,6 +17,7 @@ OQL/DOQL quality and compliance automation for web and lab systems.
 | [backend-shared-py](https://oqlos.github.io/backend-shared-py/) | Reusable shared backend library for C2004 services | Python |
 | [connect-scenario](https://oqlos.github.io/connect-scenario/) | Connect Scenario | HTML |
 | [dsllm](https://oqlos.github.io/dsllm/) | DSLLM — restricted NL->DSL deployment specifications, SVGDoc studio, and PHP/Sorust server runtime | JavaScript |
+| [dsllm-browser](https://oqlos.github.io/dsllm-browser/) | Project in the organization ecosystem. | JavaScript |
 | [oql-scenario](https://oqlos.github.io/oql-scenario/) | Canonical OQL scenario store + read-mostly HTTP API (single source for c2004 and oqlos) | Python |
 | [oqlos](https://oqlos.github.io/oqlos/) | OqlOS — Operation Query Language runtime for hardware testing | Python |
 | [oqlos-com](https://oqlos.github.io/oqlos-com/) | Oqlos Com | PHP |
@@ -44,7 +45,7 @@ OQL/DOQL quality and compliance automation for web and lab systems.
 
 ## Statystyki
 
-- **Łącznie projektów**: 25
+- **Łącznie projektów**: 26
 - **Strony projektów**: `https://oqlos.github.io/<repo>/`
 
 _Ostatnia aktualizacja: 2026-12-22_
