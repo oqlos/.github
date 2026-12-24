@@ -24,7 +24,7 @@ OQL/DOQL quality and compliance automation for web and lab systems.
 | [pay](https://oqlos.github.io/pay/) | Pay | PHP |
 | [pay-oqlos-com](https://oqlos.github.io/pay-oqlos-com/) | Pay Oqlos Com | PHP |
 | [piadc](https://oqlos.github.io/piadc/) | ADS1115 ADC Web Panel, REST API, WebSocket API and CLI for Raspberry Pi | Python |
-| [pilcd](https://oqlos.github.io/pilcd/) | Pilcd | — |
+| [pilcd](https://oqlos.github.io/pilcd/) | Pilcd | Python |
 | [pimodbus](https://oqlos.github.io/pimodbus/) | Shared Modbus RTU helpers for Waveshare IO and analog input modules | Python |
 | [pirtc](https://oqlos.github.io/pirtc/) | Raspberry Pi RTC & WatchDog Management Package | Python |
 | [rpi-brushless](https://oqlos.github.io/rpi-brushless/) | Rpi Brushless | HTML |
